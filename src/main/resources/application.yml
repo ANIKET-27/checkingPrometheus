@@ -1,0 +1,8 @@
+spring:
+  application:
+    name : SpringBood_Grafana
+management:
+  endpoints:
+    web:
+      exposure:
+        include: prometheus
